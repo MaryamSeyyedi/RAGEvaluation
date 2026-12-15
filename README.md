@@ -40,14 +40,14 @@ python evaluation\eval_runner.py
 ```
 
 
-evaluate each test case separately (slower):
+Evaluate each test case separately (slower):
 ```
 python evaluation\eval_all_metrics.py 
 ```
 
 OR
 
-evaluate all test cases in one place (faster):
+Evaluate all test cases in one place (faster):
 ```
 python evaluation\eval_all_metrics_fast.py  
 ```
@@ -88,7 +88,7 @@ Each test case contains `question` and `expected_answer` fields.
 ## Evaluation Results
 
 Evaluation results over 20 test cases using following parameters:<br/>
-    * `vector store similarity search k = 2`
+    - `vector store similarity search k = 2`
 
 | Metric  | Score | 
 | ------------- | ------------- |
