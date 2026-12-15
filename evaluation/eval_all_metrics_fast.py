@@ -89,7 +89,7 @@ for i, (original_result, test_result) in enumerate(zip(results, evaluation_resul
     evaluated_results.append(evaluated_result)
     
 
-with open("evaluated_results1.jsonl", "w", encoding="utf-8") as file:
+with open("evaluated_results.jsonl", "w", encoding="utf-8") as file:
     for result in evaluated_results:
         file.write(json.dumps(result, ensure_ascii=False) + "\n")
         
