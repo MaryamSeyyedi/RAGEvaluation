@@ -87,8 +87,8 @@ Each test case contains `question` and `expected_answer` fields.
 
 ## Evaluation Results
 
-Evaluation results over 20 test cases using following parameters:
-    - vector store similarity search k = 2
+Evaluation results over 20 test cases using following parameters:<br/>
+    * `vector store similarity search k = 2`
 
 | Metric  | Score | 
 | ------------- | ------------- |
