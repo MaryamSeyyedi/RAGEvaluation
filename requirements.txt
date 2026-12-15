@@ -1,9 +1,9 @@
 dotenv
 pymupdf
 langchain
+langchain-text-splitters
 langchain-openai
 pydantic
 numpy
 deepeval
 deepagents
-streamlit

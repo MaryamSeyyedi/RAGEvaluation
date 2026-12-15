@@ -7,7 +7,17 @@ authors = [
     { name = "Maryam Seyyedi", email = "maryam.seyyedi1998@gmail.com" }
 ]
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "deepagents>=0.7.19",
+    "deepeval>=4.2.6",
+    "dotenv>=0.9.9",
+    "langchain>=1.4.2",
+    "langchain-openai>=1.6.6",
+    "langchain-text-splitters>=1.1.2",
+    "numpy>=2.5.3",
+    "pandas>=3.0.6",
+    "pymupdf>=1.28.2",
+]
 
 [project.scripts]
 rag-evaluation = "rag_evaluation:main"
