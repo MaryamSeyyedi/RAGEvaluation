@@ -3,7 +3,7 @@
 Implementation of an AI RAG agent and evaluate the answers and the behavior with the help of DeepEval evaluation metrics:<br/>
     
 * Build a RAG tool using agent with system prompt and structured response
-* Evaluate answer relevancy, context relevancy, faithfulness and corrctness of the agent's answers
+* Evaluate answer relevancy, context relevancy, faithfulness and corrctness of the agent`s answers
 
 
 
@@ -40,16 +40,16 @@ python evaluation\eval_runner.py
 ```
 
 
-Evaluate the results:
-
+evaluate each test case separately (slower):
 ```
-python evaluation\eval_all_metrics.py # evaluate each test case separately
+python evaluation\eval_all_metrics.py 
 ```
 
 OR
 
+evaluate all test cases in one place (faster):
 ```
-python evaluation\eval_all_metrics_fast.py # evaluate all test cases in one place
+python evaluation\eval_all_metrics_fast.py  
 ```
 
 Create the evaluation summary:
@@ -81,8 +81,8 @@ python evaluation\eval_summary.py
 ## Evaluation Dataset
 
 
-'eval_dataset.jsonl': A small dataset centered on one PDF ('Penguins_ACL.pdf') including 20 test cases.
-Each test case contains 'question' and 'expected_answer' fields.
+`eval_dataset.jsonl`: A small dataset centered on one PDF (`Penguins_ACL.pdf`) including 20 test cases.
+Each test case contains `question` and `expected_answer` fields.
 
 
 ## Evaluation Results
